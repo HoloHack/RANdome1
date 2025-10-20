@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Profile Page</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const btn = document.querySelector(".btn");
+      const animeImages = document.querySelectorAll(".anime-img");
+      
+      // Button interaction
+      btn.addEventListener("click", function() {
+        alert("CPS feature coming soon!");
+      });
+
+      // Fade-in anime images on load
+      animeImages.forEach(image => {
+        image.style.opacity = 0;
+        image.addEventListener('load', () => {
+          image.style.transition = 'opacity 1.5s ease';
+          image.style.opacity = 1;
+        });
+      });
+    });
+  </script>
+</head>
+<body>
+  <nav>
+      <a href="Personalv1.html">Home</a> |
+      <a href="about.html">About Me</a> |
+      <a href="gallery.html">Gallery</a> |
+      <a href="contact.html">Contact</a>
+  </nav>
+  <hr>
+  <div class="container">
+    <!-- everything goes in here -->
+    <main>
+      <h1>My Personal Profile Webpage</h1>
+      <p>This is my <u>personal profile webpage</u> which is about the different things that I do and my hobbies.</p>
+      <a href="https://www.youtube.com" target="_blank">One of my favourite sites.</a>
+      <br><br>
+      <button class="btn">Check your cps!</button>
+      <br><br>
+      <p class="anime-title">Some of my favourite anime characters</p>
+      <img class="anime-img" src="https://th.bing.com/th/id/OIP.hbGV-j5lM-KoR9L9N5WNnwHaEo?rs=1&pid=ImgDetMain" alt="Kamado Tanjiro using sun breathing">
+      <figure>
+        <img class="anime-img" src="https://th.bing.com/th/id/OIP.Rvp99vJrSQgnhmRd-XO5dgHaEK?w=307&h=180&c=7&r=0&o=5&dpr=2&pid=1.7" alt="Luffy smiling after battle">
+        <figcaption id="myfav">
+          <small>Monkey D. Luffy, also known as "Straw Hat Luffy," is the spirited protagonist of One Piece. <br>He's the captain of the Straw Hat Pirates and dreams of becoming the Pirate King by finding the legendary treasure, One Piece. <br>After eating the Gum-Gum Fruit, Luffy gained the ability to stretch his body like rubber, which he uses creatively in battles.<br> For his unwavering determination, loyalty to his friends, and carefree nature, Luffy's journey is filled with epic adventures and heartfelt moments.</small>
+        </figcaption>
+      </figure>
+      <img class="anime-img" src="https://th.bing.com/th/id/OIP.Ugo2PikMoD-FRP8V0sbUjAHaJS?rs=1&pid=ImgDetMain" alt="Zoro swordsman from One Piece">
+      <img class="anime-img" src="https://th.bing.com/th/id/OIP.klJTzOCYgENDdEg9ePDujgHaEK?w=333&h=187&c=7&r=0&o=5&dpr=2&pid=1.7" alt="Natsu Dragneel from Fairy Tail">
+      <br><br>
+      <p><mark><strong>Luffy</strong></mark> is my favourite anime character, and I know that he is the <em>strongest.</em></p>
+      <small>Yes, I know that some of you will argue that Goku is stronger, but believe me, he ain't.</small>
+      <br>
+      <del>Goku is strongest</del>
+      <br><br>
+      <strong><em><u><mark>Luffy is strongest.</mark></u></em></strong>
+      <br><br>
+      <ins>One piece is the best anime</ins>
+      <br><br>
+      <ins>Science is my favourite subject</ins>
+      <br><br>
+    </main>
+    
+    <div>
+      <form action="">
+          <label for="name">Name:</label>
+          <input type="text" id="name" placeholder="Enter your name" required>
+          <br><br>
+          <label for="email">Email:</label>
+          <input type="email" id="email" placeholder="Enter your email" required>
+          <br><br>
+          <label for="age">Age:</label>
+          <input type="number" id="age" placeholder="Enter your age" required>
+          <br><br>
+          <label for="password">Password:</label>
+          <input type="password" id="password" placeholder="Enter your Password" required>
+          <button class="btn" type="submit">Submit</button>
+      </form>
+      
+      <table>
+          <tr>
+              <th>Username</th>
+              <th>Email</th>
+              <th>Status</th>
+          </tr>
+          <tr>
+              <td>Holohack</td>
+              <td>Shourya.education2023@gmail.com</td>
+              <td>#467</td>
+          </tr>
+          <tr>
+              <td>Something</td>
+              <td>someone.something@gmail.com</td>
+              <td>#677</td>
+          </tr>
+          <tr>
+              <td>Something2</td>
+              <td>someone2.something@gmail.com</td>
+              <td>#768</td>
+          </tr>
+      </table>
+      
+      <div class="box">
+          This is a box with padding, border, and margin!
+      </div>
+      
+      <div class="box">
+          I understand the box model now. I'm goated.
+      </div>
+      
+      <p>Thanks for visiting!</p>
+      <a href="mailto:shourya.education2023@gmail.com" target="_blank">Email</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2023 My Profile Page</p>
+    <p>Follow me on social media:</p>
+    <ul>
+        <li><a href="https://www.facebook.com" target="_blank">Facebook</a></li>
+        <li><a href="https://www.twitter.com" target="_blank">Twitter</a></li>
+        <li><a href="https://www.instagram.com" target="_blank">Instagram</a></li>
+    </ul>
+  </footer>
+</body>
+</html>
